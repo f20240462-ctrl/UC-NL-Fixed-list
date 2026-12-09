@@ -1,7 +1,7 @@
 {
   "funnel": {
-    "collected": 0,
-    "prefiltered": 0,
+    "collected": 38977,
+    "prefiltered": 11713,
     "tagged": 1874,
     "duplicates": 6,
     "on_topic": 1774,
@@ -1031,27 +1031,27 @@
   "sources": [
     {
       "source": "Google Play reviews",
-      "pulled": 0,
-      "prefiltered": 0,
+      "pulled": 37133,
+      "prefiltered": 10803,
       "tagged": 1410,
       "kept": 1113,
-      "period": ""
+      "period": "2015-05 to 2026-12"
     },
     {
       "source": "App Store reviews",
-      "pulled": 0,
-      "prefiltered": 0,
+      "pulled": 986,
+      "prefiltered": 700,
       "tagged": 254,
       "kept": 237,
-      "period": ""
+      "period": "2017-09 to 2026-12"
     },
     {
       "source": "YouTube comments",
-      "pulled": 0,
-      "prefiltered": 0,
+      "pulled": 858,
+      "prefiltered": 210,
       "tagged": 210,
       "kept": 126,
-      "period": ""
+      "period": "2022-08 to 2026-12"
     }
   ],
   "models": {

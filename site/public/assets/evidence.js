@@ -5,6 +5,7 @@ const [E, S, G, C, H, B, N] = await Promise.all([
   loadJSON("engine", {}), loadJSON("surveys", {}), loadJSON("golden", {}), loadJSON("corrections", []), loadJSON("hypotheses", []),
   loadJSON("codebook", {}), loadJSON("not_pursued", []),
 ]);
+const FX = await loadJSON("fixlist_eval", {});
 document.getElementById("foot").innerHTML = footer();
 
 const f = E.funnel || {};
@@ -71,6 +72,10 @@ parts.push(`<section><div class="section-head"><div class="kicker">3 · Golden s
       ? [v.n ? `${v.agree} of ${v.n}` : "–", `${FIELDS[k] || k}${v.range ? ` · range ${pct(v.range[0])}–${pct(v.range[1])}` : ""}`]
       : [v === null ? "–" : pct(v), `agreement: ${FIELDS[k] || k}`])) +
     `<p class="note">Twenty items is a small check: the range is where the true agreement plausibly lies (95% Wilson interval).</p>` +
+    (G.second_look ? `<h3 style="margin-top:16px">Second look at every disagreement</h3><p class="sub">${esc(G.second_look.note)}</p>` +
+      table(["Field", "Raw agreement", "AI right after second look"], Object.entries(G.scores || {}).filter(([, v]) => v && v.n).map(([k, v]) => {
+        const r = (G.second_look.scores || {})[k] || {}; return [esc(FIELDS[k] || k), `${v.agree} of ${v.n}`, r.n ? `${r.agree} of ${r.n}` : "–"]; })) +
+      `<p class="note"><b>Verdict:</b> ${esc(G.second_look.verdict)}</p>` : "") +
     ((G.confusion || []).length ? `<h3 style="margin-top:16px">Where it failed</h3>${table(["Field", "Human said", "AI said", "Times"],
       G.confusion.map((c) => [esc(FIELDS[c.field] || c.field), esc(nice(c.human)), esc(nice(c.engine)), num(c.count)]), { numeric: ["Times"] })}` : "") +
     `<div style="margin-top:14px">${table(["#", "Text", ...Object.values(FIELDS)], items.map((it, i) => [
@@ -83,6 +88,22 @@ parts.push(`<section><div class="section-head"><div class="kicker">3 · Golden s
     ]))}</div>` : `<div class="card"><p class="muted" style="margin:0">Not scored yet. Run <code>python golden.py sample</code>, label
       <code>data/golden_set.csv</code> by hand, then <code>python golden.py score</code> and <code>python export_site.py</code>.</p></div>`}
 </section>`);
+
+// 3b. MVP eval
+if (FX.methods) {
+  const M = FX.methods, K = { job_count_right: "Right number of jobs", trade: "Right trade", who_fixes: "Who fixes it (you, landlord, DIY)", urgency: "Urgency", urgent_recall: "Urgent jobs caught" };
+  const pass = (FX.decisions || []).filter((d) => d.pass).length;
+  parts.push(`<section><div class="section-head"><div class="kicker">3b · MVP eval</div>
+    <h2>The Fix List AI is checked against ${num(FX.cases)} hand-labelled problems before it ships</h2>
+    <p class="sub">The prototype's AI does one job: turn a customer's note into separate jobs with a trade, who pays and urgency. Each method
+      below is scored against the same labelled set. Bundling and when to nudge are decided in code, and checked by ${num((FX.decisions || []).length)} fixed tests.</p></div>
+    ${table(["Check", ...M.map((m) => m.method === "rules" ? "Keyword rules (no AI)" : `AI (${esc(m.method)})`)],
+      Object.entries(K).map(([k, label]) => [esc(label), ...M.map((m) => m[k] ? `${m[k].k} of ${m[k].n} (${pct(m[k].share)})` : "–")]))}
+    <p class="note">Decision tests passed: <b>${pass} of ${num((FX.decisions || []).length)}</b>. Gate: the AI version ships only if it catches every urgent job
+      the rules catch and invents no jobs; otherwise the app falls back to the rules and says so on screen. Last run ${esc((FX.run_at || "").slice(0, 10))}.</p>
+    ${M.length < 2 ? `<p class="note muted">AI run pending: <code>node scripts/eval-fixlist.mjs --ai</code> adds the AI column.</p>` : ""}
+  </section>`);
+}
 
 // 4. corrections
 parts.push(`<section><div class="section-head"><div class="kicker">4 · Corrections</div>

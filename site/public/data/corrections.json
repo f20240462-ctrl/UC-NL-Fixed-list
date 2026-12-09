@@ -1,0 +1,51 @@
+[
+ {
+  "where": "Discovery engine",
+  "title": "Almost everyone was counted as a non-returner",
+  "ai_output": "The first analysis counted 747 of 808 conversations as 'did not return', because any review without a stated next step was treated as leaving.",
+  "why_rejected": "A complaint with no stated next step is not evidence that the person left. It inflated the leak and drowned the fine-job leavers we care about.",
+  "change": "Conversations are now split into 'left' (says they went elsewhere or put it off), 'at risk' (complained, next step not stated) and 'returned'. The ranking reports leaks after a fine job separately."
+ },
+ {
+  "where": "Discovery engine",
+  "title": "Ranking said quality and price are the problem",
+  "ai_output": "Bad first jobs (18%) and price (12%) were the biggest themes; 'job too small for an app' and 'trusts a person' were under 2%.",
+  "why_rejected": "Survey respondents who did not come back were as satisfied as those who did (4.3 vs 4.0 of 5) and did not mention price. Store reviews over-represent unhappy people and are written at the first job, before any next need.",
+  "change": "Store reviews are re-weighted to the public star mix, the score gives half its weight to leaks after a fine job, and price and pro-side issues score zero because the brief rules them out. Reddit 'need' threads were added to see the next-need moment."
+ },
+ {
+  "where": "Tagger",
+  "title": "Cut-off and malformed answers from the model",
+  "ai_output": "At 25 items per request, the model's JSON was cut off mid-answer ('Unterminated string'), and some labels used values outside the taxonomy.",
+  "why_rejected": "Every label is checked against the fixed schema; anything that fails is not saved.",
+  "change": "Failed batches are split in half and retried, single failures are re-tagged one by one, and the batch size was lowered to 15."
+ },
+ {
+  "where": "Tagger",
+  "title": "Evidence quotes the text doesn't contain",
+  "ai_output": "Some tags came with an 'evidence quote' that is paraphrased or not in the source text at all.",
+  "why_rejected": "A tag that can't point to the customer's own words can't be trusted or checked.",
+  "change": "The quality gate drops any tag whose quote is not found word for word in the text, and any low-confidence tag. The counts are shown on this page."
+ },
+ {
+  "where": "Golden set (20 hand-labelled reviews)",
+  "title": "The AI invents what people did next",
+  "ai_output": "For reviews that never say what the person did next, the AI often filled in 'put it off' or 'switched to a competitor'. Example: 'Any other local guy would have done this for just 25% of the amount' was tagged switched_competitor, though the person never says they switched.",
+  "why_rejected": "A guessed next step inflates the 'left' group, which is the denominator for silent leavers. After a second look at every disagreement, the AI was wrong on 5 of 14 next-step labels, its weakest field.",
+  "change": "'Left' counts are reported as an upper bound, the codebook now says 'only if said in words, otherwise unknown', and the survey (not reviews) is the source for repeat rates."
+ },
+ {
+  "where": "Golden set and price review",
+  "title": "Minimum-charge complaints were counted as price",
+  "ai_output": "About 21 reviews tagged price_perception are about a fee that is too big for a tiny job: 'So for this 2 small works I am paying 650', 'you have to spend minimum 200 at any cost'.",
+  "why_rejected": "The codebook boundary says a fee too large for one small job is small_job_not_worth_app. Counting them as price hides the 'too small to bother' leak the survey found.",
+  "change": "These are listed as a known undercount: 'job too small' is at least 31 mentions (10 tagged + ~21 relabelled), not 10. Price stays out of scope either way."
+ },
+ {
+  "where": "Golden set",
+  "title": "Questions and DIY tips counted as customer experiences",
+  "ai_output": "'kitna charges liya ma'am for complete house cleaning' and a tip about fitting a filter yourself were tagged relevant.",
+  "why_rejected": "Neither describes using UC as a customer, so neither says anything about returning.",
+  "change": "Relevance agreement is shown on this page (13 of 18 raw). Off-topic YouTube comments are the main source, so YouTube shares are read with that caveat."
+ }
+]

@@ -1,0 +1,12 @@
+[
+  {"id": "H1", "belief": "The next need goes to a local person because it shows up urgent, not because UC did a bad job.", "type": "Desirability",
+   "engine": "Few fine-job leavers in reviews; reviews are written at the first job.", "survey": "Satisfaction equal for returners and non-returners; 5 of 12 non-returners used a local contact.", "interviews": "", "status": "Supported, needs interviews"},
+  {"id": "H2", "belief": "People would act earlier if something told them what is due and when.", "type": "Desirability",
+   "engine": "'Nothing prompted them' is a small share of review themes.", "survey": "11 of 16 want 'knowing when something is due'; 2 of 16 use reminders.", "interviews": "", "status": "Mixed"},
+  {"id": "H3", "belief": "For a small job, UC loses on effort and speed, not price.", "type": "Desirability",
+   "engine": "'Job too small for an app' appears but rarely.", "survey": "'Too small a job' and 'easier to call' were given; price was not.", "interviews": "", "status": "Supported, needs interviews"},
+  {"id": "H4", "belief": "Missing slots push some people to a local contact.", "type": "Feasibility",
+   "engine": "Top theme among people who left after a fine job.", "survey": "Not asked.", "interviews": "", "status": "Open"},
+  {"id": "H5", "belief": "Renters leave repairs to the landlord, so their next UC need is cleaning, appliances, pest control or salon.", "type": "Viability",
+   "engine": "Few posts state a household type.", "survey": "2 of 11 living on their own said the landlord or building handles repairs.", "interviews": "", "status": "Open"}
+]

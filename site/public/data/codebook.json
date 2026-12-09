@@ -1,0 +1,266 @@
+{
+ "fields": [
+  {
+   "field": "journey_stage",
+   "about": "Where in the customer's journey the text is speaking from.",
+   "codes": [
+    {
+     "code": "deciding_need",
+     "definition": "Working out whether something needs a professional at all.",
+     "example": null
+    },
+    {
+     "code": "booking",
+     "definition": "Finding the service, choosing, getting a slot, paying.",
+     "example": null
+    },
+    {
+     "code": "during_service",
+     "definition": "While the professional is in the home.",
+     "example": null
+    },
+    {
+     "code": "after_service",
+     "definition": "Right after the job: result, follow-up, refund, rating.",
+     "example": null
+    },
+    {
+     "code": "next_need",
+     "definition": "A later, separate need: what they did about it and who they turned to.",
+     "example": null
+    },
+    {
+     "code": "general_opinion",
+     "definition": "A view about UC with no specific stage.",
+     "example": null
+    }
+   ]
+  },
+  {
+   "field": "next_behaviour",
+   "about": "What the person did about their next home need, if the text says.",
+   "codes": [
+    {
+     "code": "rebooked_uc_same_category",
+     "definition": "Booked UC again for the same kind of service.",
+     "example": {
+      "id": "820a676f8174",
+      "quote": "She is really very good. Definitely I will call her again"
+     }
+    },
+    {
+     "code": "rebooked_uc_other_category",
+     "definition": "Booked UC again for a different service.",
+     "example": {
+      "id": "256734ee0ebe",
+      "quote": "UC app keeps showing no slots available whereas for a new work the same carpenter is available"
+     }
+    },
+    {
+     "code": "regular_uc_user",
+     "definition": "Describes ongoing, habitual UC use.",
+     "example": {
+      "id": "15fa51e1019a",
+      "quote": "There's always someone available even when I book just a day before. Perfect when I need last minute service!"
+     }
+    },
+    {
+     "code": "went_to_same_pro_directly",
+     "definition": "Took the professional's number and booked them off the app.",
+     "example": {
+      "id": "5e314e78c8fb",
+      "quote": "now there's a heavy increase in rates."
+     }
+    },
+    {
+     "code": "local_or_known_provider",
+     "definition": "A non-UC alternative: society or building staff, a local shop, a neighbour's contact.",
+     "example": {
+      "id": "d0b42f64dbd5",
+      "quote": "Just Hireing House keeping for 1000rs will do better then this Team."
+     }
+    },
+    {
+     "code": "diy_or_household_help",
+     "definition": "Did it themselves, or a maid or family member did it.",
+     "example": {
+      "id": "5dec91b64434",
+      "quote": "Rescheduling will not help as now I will compete the work myself."
+     }
+    },
+    {
+     "code": "deferred_or_avoided",
+     "definition": "The need existed but they put it off.",
+     "example": {
+      "id": "0de60f86ec20",
+      "quote": "The service is never available. Almost every time you try to book, the slots are already full."
+     }
+    },
+    {
+     "code": "switched_competitor",
+     "definition": "Another app or a brand service centre.",
+     "example": {
+      "id": "24db58d46ac7",
+      "quote": "Native M1X repeatedly fails every 1–2 months despite renewing my 2-year service plan. Third recurrence of the same issue."
+     }
+    },
+    {
+     "code": "no_need_arose",
+     "definition": "Says nothing else needed doing.",
+     "example": {
+      "id": "de7463d6f5c5",
+      "quote": "installed the app, didn't find a valuable service, deleted it"
+     }
+    },
+    {
+     "code": "unknown",
+     "definition": "The text does not say. This is the default; do not guess.",
+     "example": {
+      "id": "cb4eb5385d95",
+      "quote": "Prices are increasing day by day."
+     }
+    }
+   ]
+  },
+  {
+   "field": "reason_codes",
+   "about": "Why they did or did not come back. 1 to 3 codes, most important first.",
+   "codes": [
+    {
+     "code": "quality_or_bad_experience",
+     "definition": "The job went wrong: late, poor work, damage, rude.",
+     "example": {
+      "id": "b1e25ee71466",
+      "quote": "Despite this assurance, a non-original part was installed."
+     }
+    },
+    {
+     "code": "price_perception",
+     "definition": "Felt expensive compared with an alternative. NOT 'too small to bother' (see small_job).",
+     "example": {
+      "id": "cb4eb5385d95",
+      "quote": "Prices are increasing day by day."
+     }
+    },
+    {
+     "code": "refund_or_support_issue",
+     "definition": "Trouble getting money back or reaching support.",
+     "example": {
+      "id": "0ef1753d7664",
+      "quote": "I had booked insta pack which got expitlred. Earlier they use to extend it but this time they settled the prepaid amount neither extended"
+     }
+    },
+    {
+     "code": "need_is_infrequent",
+     "definition": "The service is naturally rare (AC, deep clean): no next need yet.",
+     "example": null
+    },
+    {
+     "code": "no_trigger_or_forgot",
+     "definition": "The need existed but nothing prompted them; forgot or noticed late.",
+     "example": null
+    },
+    {
+     "code": "didnt_know_uc_offers_it",
+     "definition": "Did not know UC does that category.",
+     "example": {
+      "id": "56cd82230640",
+      "quote": "add cooking for food options is best for users"
+     }
+    },
+    {
+     "code": "small_job_not_worth_app",
+     "definition": "The job felt too minor for an app booking ('just a switch', 'easier to call someone'). Use this, not price, when the complaint is about the visit being too big for the job.",
+     "example": {
+      "id": "688f39735eaf",
+      "quote": "their technicians are denying small jobs,looking for bigger faults,giving fake updates"
+     }
+    },
+    {
+     "code": "trust_in_person_not_platform",
+     "definition": "Prefers a known person or the same professional over the platform.",
+     "example": {
+      "id": "ecdfe24ec89e",
+      "quote": "The person who came for cleaning the sofa,, he is very honest in his work ,, well mannered,, and hard working"
+     }
+    },
+    {
+     "code": "booking_friction_slots",
+     "definition": "No slot, cancellations, hard to choose or find the service.",
+     "example": {
+      "id": "b65ae9c63098",
+      "quote": "they have no slots after you book a package. no refunds available."
+     }
+    },
+    {
+     "code": "hard_to_judge_if_needed",
+     "definition": "Unsure whether it needs a professional, or how urgent it is.",
+     "example": {
+      "id": "14775c0158c9",
+      "quote": "Kya kya included tha  service mei ? I mean  fridge  ki safai ya fridge hata kar safai bhi kari thi ?"
+     }
+    },
+    {
+     "code": "household_decision_dynamics",
+     "definition": "Someone else in the home decides or pays.",
+     "example": {
+      "id": "3ff2ad05fc41",
+      "quote": "hum mostly sb mil kr ghr ki cleaning krte hai"
+     }
+    },
+    {
+     "code": "moved_or_life_change",
+     "definition": "Moved home or circumstances changed.",
+     "example": null
+    },
+    {
+     "code": "positive_habit_or_reliability",
+     "definition": "A reason they DID come back: reliable, habit.",
+     "example": {
+      "id": "c72ed91e6f09",
+      "quote": "The Help arrives on time. They first understand the work that has to be done.They complete the work properly"
+     }
+    },
+    {
+     "code": "convenience_and_predictability",
+     "definition": "A reason they DID come back: easy, predictable.",
+     "example": {
+      "id": "7668731647e5",
+      "quote": "please start instant help service at sector 106 dwarka expressway"
+     }
+    },
+    {
+     "code": "other",
+     "definition": "None of the above.",
+     "example": {
+      "id": "3930105be754",
+      "quote": "टीडीएस ग्राहक के हिसाब से सेट किया जा सके ऐसी तकनीकी व्यवस्था होनी चाहिए"
+     }
+    }
+   ]
+  },
+  {
+   "field": "nothing_went_wrong",
+   "about": "True if the service itself went fine (or no complaint is made). These people are the brief's real target: a fine job, yet no rebooking.",
+   "codes": []
+  }
+ ],
+ "boundaries": [
+  {
+   "pair": "price_perception vs small_job_not_worth_app",
+   "rule": "'Too expensive for changing one switch' is small_job: the issue is the job's size, not UC's price."
+  },
+  {
+   "pair": "trust_in_person_not_platform vs went_to_same_pro_directly",
+   "rule": "The reason (trust) is a reason code; booking the same pro off the app is the behaviour. Both can apply."
+  },
+  {
+   "pair": "left vs at risk",
+   "rule": "A complaint with no stated next step is at risk, not left. Only a stated alternative or 'put it off' counts as left."
+  },
+  {
+   "pair": "unknown",
+   "rule": "If the text does not say what happened next, next_behaviour is unknown. Never infer it from sentiment."
+  }
+ ]
+}

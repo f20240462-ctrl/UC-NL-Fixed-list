@@ -1,0 +1,7 @@
+[
+  {"theme": "Bad or poor first job", "reason": "quality_or_bad_experience", "why_not": "The largest theme in reviews, but fixing it means managing professionals, which the brief rules out. Survey non-returners were as satisfied as returners, so it is not why happy customers fail to come back."},
+  {"theme": "Feels expensive", "reason": "price_perception", "why_not": "Pricing, discounts and memberships are out of bounds. Price also did not come up when survey respondents explained where they went instead."},
+  {"theme": "No slot or hard to book", "reason": "booking_friction_slots", "why_not": "A real lead the engine surfaced on its own, and high among silent leavers. But slot supply is UC's side and the MVP cannot see availability, so we only use it as a side effect: the customer picks their own free window for a planned visit."},
+  {"theme": "Remind people when a service is due", "reason": "no_trigger_or_forgot", "why_not": "11 of 16 asked for it, so it was the obvious idea. Most due services (AC, deep cleaning) recur every 6-12 months, outside the 90-day window, and 5 of 6 already thought of UC, so recall is not where they are lost."},
+  {"theme": "Tell people which categories UC offers", "reason": "didnt_know_uc_offers_it", "why_not": "Survey respondents already knew about 6 of 10 categories on average; an awareness push would miss the real gap."}
+]

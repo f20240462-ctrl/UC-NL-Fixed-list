@@ -1,0 +1,1088 @@
+{
+  "funnel": {
+    "collected": 0,
+    "prefiltered": 0,
+    "tagged": 1874,
+    "duplicates": 6,
+    "on_topic": 1774,
+    "quote_verbatim_share": 0.845,
+    "quote_failed": 275,
+    "low_confidence": 24,
+    "passed_gate": 1476,
+    "leak": 1160,
+    "left_after_fine_job": 70,
+    "returned": 115
+  },
+  "outcomes": {
+    "left": 682,
+    "at_risk": 478,
+    "other": 201,
+    "returned": 115
+  },
+  "tree": [
+    {
+      "key": "need",
+      "label": "A new need arises within 90 days",
+      "weighted": 0,
+      "after_fine_job": 0,
+      "themes": [
+        "Need comes rarely",
+        "Moved or life changed"
+      ]
+    },
+    {
+      "key": "notice",
+      "label": "They notice it and act on it",
+      "weighted": 0.0,
+      "after_fine_job": 0,
+      "themes": [
+        "Nothing prompted them",
+        "Unsure if it needs a pro"
+      ]
+    },
+    {
+      "key": "recall",
+      "label": "They think of UC for it",
+      "weighted": 0.0,
+      "after_fine_job": 1,
+      "themes": [
+        "Didn't know UC does it"
+      ]
+    },
+    {
+      "key": "choice",
+      "label": "They pick UC over the alternatives",
+      "weighted": 24.1,
+      "after_fine_job": 41,
+      "themes": [
+        "Job too small for an app",
+        "Trusts a person, not the app",
+        "Feels expensive",
+        "Someone else decides"
+      ]
+    },
+    {
+      "key": "book",
+      "label": "They find a slot and book",
+      "weighted": 36.2,
+      "after_fine_job": 33,
+      "themes": [
+        "No slot or hard to book"
+      ]
+    },
+    {
+      "key": "complete",
+      "label": "The booking completes cleanly",
+      "weighted": 23.1,
+      "after_fine_job": 10,
+      "themes": [
+        "Refund or support trouble"
+      ]
+    },
+    {
+      "key": "experience",
+      "label": "First job left them willing to return",
+      "weighted": 50.1,
+      "after_fine_job": 1,
+      "themes": [
+        "Bad or poor first job"
+      ]
+    }
+  ],
+  "bias": {
+    "star_mix": [
+      {
+        "stars": 5,
+        "sample": 0.169,
+        "public": 0.7
+      },
+      {
+        "stars": 4,
+        "sample": 0.05,
+        "public": 0.12
+      },
+      {
+        "stars": 3,
+        "sample": 0.059,
+        "public": 0.04
+      },
+      {
+        "stars": 2,
+        "sample": 0.113,
+        "public": 0.03
+      },
+      {
+        "stars": 1,
+        "sample": 0.609,
+        "public": 0.11
+      }
+    ],
+    "negative_raw": 0.794,
+    "negative_weighted": 0.324,
+    "silent_n": 46,
+    "silent_turn_to": {
+      "Put it off": 0.717,
+      "Another app or brand": 0.152,
+      "Did it themselves": 0.087,
+      "Same pro, off the app": 0.043
+    },
+    "silent_trigger": {
+      "Not stated": 0.891,
+      "Routine or self-care": 0.087,
+      "Something broke": 0.022
+    },
+    "reddit_need_n": 0,
+    "reddit_turn_to": {}
+  },
+  "opportunities": [
+    {
+      "reason": "booking_friction_slots",
+      "theme": "No slot or hard to book",
+      "branch": "book",
+      "mentions": 521,
+      "weighted_share": 0.362,
+      "after_fine_job": 33,
+      "share_after_fine_job": 0.302,
+      "controllable": 0.5,
+      "note": "",
+      "score": 16.6,
+      "top_categories": [
+        "Several or unclear",
+        "Cleaning",
+        "Salon for women"
+      ],
+      "turn_to": [
+        "Put it off",
+        "Another app or brand",
+        "Local or known person"
+      ],
+      "quotes": [
+        {
+          "id": "c4ae5f9ec92d",
+          "quote": "Electrician n plumber were very punctual n good at work, did perfect job. But carpenter called to cancel after booking time was over.",
+          "source": "play_store",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap",
+          "fine_job": true,
+          "behaviour": "Put it off"
+        },
+        {
+          "id": "3682c9cee5de",
+          "quote": "during payment it will not let you select that option",
+          "source": "play_store",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap",
+          "fine_job": true,
+          "behaviour": "Put it off"
+        },
+        {
+          "id": "ec41e27f2ee8",
+          "quote": "every time when I'm checking time slots not available for 2 days",
+          "source": "play_store",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap",
+          "fine_job": true,
+          "behaviour": "Not stated"
+        },
+        {
+          "id": "9d2b19510830",
+          "quote": "worst experience they have cancelled my booking for no reason the househelp was right on the door they still cancelled my booking",
+          "source": "play_store",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap",
+          "fine_job": true,
+          "behaviour": "Put it off"
+        },
+        {
+          "id": "66660b2218f9",
+          "quote": "Impossible to book Native M2 servicing",
+          "source": "play_store",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap",
+          "fine_job": true,
+          "behaviour": "Not stated"
+        }
+      ]
+    },
+    {
+      "reason": "quality_or_bad_experience",
+      "theme": "Bad or poor first job",
+      "branch": "experience",
+      "mentions": 737,
+      "weighted_share": 0.501,
+      "after_fine_job": 1,
+      "share_after_fine_job": 0.003,
+      "controllable": 0.2,
+      "note": "mostly pro and ops side",
+      "score": 5.0,
+      "top_categories": [
+        "Several or unclear",
+        "Cleaning",
+        "AC and appliance repair"
+      ],
+      "turn_to": [
+        "Put it off",
+        "Another app or brand",
+        "Local or known person"
+      ],
+      "quotes": [
+        {
+          "id": "30441711f54b",
+          "quote": "customer support is the worst ever, AI chatbot picks up and it's impossible to reach an actual human",
+          "source": "play_store",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap",
+          "fine_job": true,
+          "behaviour": "Put it off"
+        },
+        {
+          "id": "c62cfcbaf92b",
+          "quote": "find a relatable shop near your house and stop booking from urban clap.",
+          "source": "app_store",
+          "url": "https://apps.apple.com/in/app/id1032480595",
+          "fine_job": false,
+          "behaviour": "Local or known person"
+        },
+        {
+          "id": "2cbbedabaf70",
+          "quote": "I cancelled that appointment n booked it from other app. never gonna used their services",
+          "source": "play_store",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap",
+          "fine_job": false,
+          "behaviour": "Another app or brand"
+        },
+        {
+          "id": "48c7f2054895",
+          "quote": "Seems like i have to find some other place for that.",
+          "source": "app_store",
+          "url": "https://apps.apple.com/in/app/id1032480595",
+          "fine_job": false,
+          "behaviour": "Another app or brand"
+        },
+        {
+          "id": "fd7a159ff914",
+          "quote": "hame charj pahot Jayda lete hai upar Se urban company antrand bande bhi Rakh rahi hai",
+          "source": "youtube",
+          "url": "https://www.youtube.com/watch?v=QdbeNS-mHlI",
+          "fine_job": false,
+          "behaviour": "Not stated"
+        }
+      ]
+    },
+    {
+      "reason": "trust_in_person_not_platform",
+      "theme": "Trusts a person, not the app",
+      "branch": "choice",
+      "mentions": 41,
+      "weighted_share": 0.042,
+      "after_fine_job": 3,
+      "share_after_fine_job": 0.152,
+      "controllable": 0.5,
+      "note": "",
+      "score": 4.8,
+      "top_categories": [
+        "Several or unclear",
+        "AC and appliance repair",
+        "Salon for women"
+      ],
+      "turn_to": [
+        "Put it off",
+        "Another app or brand",
+        "Local or known person"
+      ],
+      "quotes": [
+        {
+          "id": "4d2ea34f6d78",
+          "quote": "For any future work at my home, you are the only one I will call.",
+          "source": "play_store",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap",
+          "fine_job": true,
+          "behaviour": "Same pro, off the app"
+        },
+        {
+          "id": "665e2278e79b",
+          "quote": "Mene 2 sal pehle electrician repairing ke liye banda bulaya tha ab uske bad 3-4 bar bulaya direct call krke.",
+          "source": "youtube",
+          "url": "https://www.youtube.com/watch?v=wfpiq3n_PIk",
+          "fine_job": true,
+          "behaviour": "Same pro, off the app"
+        },
+        {
+          "id": "ce40bf064c16",
+          "quote": "I'll not book unless I get my reliable professional.",
+          "source": "play_store",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap",
+          "fine_job": true,
+          "behaviour": "Put it off"
+        },
+        {
+          "id": "c62cfcbaf92b",
+          "quote": "find a relatable shop near your house and stop booking from urban clap.",
+          "source": "app_store",
+          "url": "https://apps.apple.com/in/app/id1032480595",
+          "fine_job": false,
+          "behaviour": "Local or known person"
+        },
+        {
+          "id": "d204990c4267",
+          "quote": "Not a safe experience.",
+          "source": "app_store",
+          "url": "https://apps.apple.com/in/app/id1032480595",
+          "fine_job": false,
+          "behaviour": "Put it off"
+        }
+      ]
+    },
+    {
+      "reason": "refund_or_support_issue",
+      "theme": "Refund or support trouble",
+      "branch": "complete",
+      "mentions": 515,
+      "weighted_share": 0.231,
+      "after_fine_job": 10,
+      "share_after_fine_job": 0.05,
+      "controllable": 0.2,
+      "note": "mostly support ops",
+      "score": 2.8,
+      "top_categories": [
+        "Several or unclear",
+        "Cleaning",
+        "AC and appliance repair"
+      ],
+      "turn_to": [
+        "Put it off",
+        "Another app or brand",
+        "Local or known person"
+      ],
+      "quotes": [
+        {
+          "id": "30441711f54b",
+          "quote": "customer support is the worst ever, AI chatbot picks up and it's impossible to reach an actual human",
+          "source": "play_store",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap",
+          "fine_job": true,
+          "behaviour": "Put it off"
+        },
+        {
+          "id": "7b0fd629c453",
+          "quote": "No human support if there's an issue with the service or product. Assign a human to resolve issues for a human, AI chatbots make the experience a frustrating loop.",
+          "source": "play_store",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap",
+          "fine_job": true,
+          "behaviour": "Put it off"
+        },
+        {
+          "id": "9d2b19510830",
+          "quote": "worst experience they have cancelled my booking for no reason the househelp was right on the door they still cancelled my booking",
+          "source": "play_store",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap",
+          "fine_job": true,
+          "behaviour": "Put it off"
+        },
+        {
+          "id": "0fcd9800fe79",
+          "quote": "The app charged me 144 which i paid via UPI and the invoice showed only 94 and only that much was refunded after the UC partner did not turn up",
+          "source": "play_store",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap",
+          "fine_job": true,
+          "behaviour": "Put it off"
+        },
+        {
+          "id": "66660b2218f9",
+          "quote": "Impossible to book Native M2 servicing",
+          "source": "play_store",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap",
+          "fine_job": true,
+          "behaviour": "Not stated"
+        }
+      ]
+    },
+    {
+      "reason": "small_job_not_worth_app",
+      "theme": "Job too small for an app",
+      "branch": "choice",
+      "mentions": 10,
+      "weighted_share": 0.005,
+      "after_fine_job": 3,
+      "share_after_fine_job": 0.021,
+      "controllable": 1.0,
+      "note": "",
+      "score": 1.3,
+      "top_categories": [
+        "Cleaning",
+        "Plumbing, electrical, carpentry",
+        "AC and appliance repair"
+      ],
+      "turn_to": [
+        "Put it off",
+        "Did it themselves",
+        "Another app or brand"
+      ],
+      "quotes": [
+        {
+          "id": "fb70f0c8e474",
+          "quote": "you have to spend minimum 200 at any cost you repair your item or not",
+          "source": "play_store",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap",
+          "fine_job": true,
+          "behaviour": "Not stated"
+        },
+        {
+          "id": "2f37a348cebe",
+          "quote": "Cleaning to khud s hi karte h hum",
+          "source": "youtube",
+          "url": "https://www.youtube.com/watch?v=Tl8lUKXas2k",
+          "fine_job": true,
+          "behaviour": "Did it themselves"
+        },
+        {
+          "id": "3ed9d99c60d4",
+          "quote": "single recliner cleaning, It's not available",
+          "source": "play_store",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap",
+          "fine_job": true,
+          "behaviour": "Put it off"
+        },
+        {
+          "id": "87075f26067c",
+          "quote": "Hidden charges ( minimum order fee and convenient charges) almost double for smal works",
+          "source": "play_store",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap",
+          "fine_job": false,
+          "behaviour": "Put it off"
+        },
+        {
+          "id": "54117568fa1a",
+          "quote": "I had booked Living room and One bedroom Window sofa and Cob web cleaning which was cancelled at last point by Urban Company I received refund yet the service I needed was not given.",
+          "source": "play_store",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap",
+          "fine_job": false,
+          "behaviour": "Put it off"
+        }
+      ]
+    },
+    {
+      "reason": "household_decision_dynamics",
+      "theme": "Someone else decides",
+      "branch": "choice",
+      "mentions": 1,
+      "weighted_share": 0.002,
+      "after_fine_job": 1,
+      "share_after_fine_job": 0.016,
+      "controllable": 0.5,
+      "note": "",
+      "score": 0.5,
+      "top_categories": [
+        "Cleaning"
+      ],
+      "turn_to": [
+        "Did it themselves"
+      ],
+      "quotes": [
+        {
+          "id": "3ff2ad05fc41",
+          "quote": "hum mostly sb mil kr ghr ki cleaning krte hai",
+          "source": "youtube",
+          "url": "https://www.youtube.com/watch?v=Tl8lUKXas2k",
+          "fine_job": true,
+          "behaviour": "Did it themselves"
+        }
+      ]
+    },
+    {
+      "reason": "didnt_know_uc_offers_it",
+      "theme": "Didn't know UC does it",
+      "branch": "recall",
+      "mentions": 2,
+      "weighted_share": 0.0,
+      "after_fine_job": 1,
+      "share_after_fine_job": 0.003,
+      "controllable": 1.0,
+      "note": "",
+      "score": 0.2,
+      "top_categories": [
+        "Several or unclear",
+        "Plumbing, electrical, carpentry"
+      ],
+      "turn_to": [],
+      "quotes": [
+        {
+          "id": "de7463d6f5c5",
+          "quote": "installed the app, didn't find a valuable service, deleted it",
+          "source": "play_store",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap",
+          "fine_job": true,
+          "behaviour": "No new need"
+        },
+        {
+          "id": "c039fc9e1c98",
+          "quote": "No custom request section, like I need to get socket sized hole drilled in my wooden table",
+          "source": "play_store",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap",
+          "fine_job": false,
+          "behaviour": "Not stated"
+        }
+      ]
+    },
+    {
+      "reason": "price_perception",
+      "theme": "Feels expensive",
+      "branch": "choice",
+      "mentions": 294,
+      "weighted_share": 0.192,
+      "after_fine_job": 34,
+      "share_after_fine_job": 0.529,
+      "controllable": 0.0,
+      "note": "pricing is out of scope",
+      "score": 0.0,
+      "top_categories": [
+        "Several or unclear",
+        "AC and appliance repair",
+        "Cleaning"
+      ],
+      "turn_to": [
+        "Put it off",
+        "Another app or brand",
+        "Local or known person"
+      ],
+      "quotes": [
+        {
+          "id": "3682c9cee5de",
+          "quote": "during payment it will not let you select that option",
+          "source": "play_store",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap",
+          "fine_job": true,
+          "behaviour": "Put it off"
+        },
+        {
+          "id": "fb70f0c8e474",
+          "quote": "you have to spend minimum 200 at any cost you repair your item or not",
+          "source": "play_store",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap",
+          "fine_job": true,
+          "behaviour": "Not stated"
+        },
+        {
+          "id": "35349b12f83b",
+          "quote": "Services are also fine only If you keep using it they will make it more expensive for you.",
+          "source": "play_store",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap",
+          "fine_job": true,
+          "behaviour": "Not stated"
+        },
+        {
+          "id": "5522129fb419",
+          "quote": "The service and app are really good. But they increased the price after 1st booking",
+          "source": "play_store",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap",
+          "fine_job": true,
+          "behaviour": "Put it off"
+        },
+        {
+          "id": "6348ef7227cf",
+          "quote": "just gas change 1700rs ,real price gas 400rs",
+          "source": "play_store",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap",
+          "fine_job": true,
+          "behaviour": "Not stated"
+        }
+      ]
+    },
+    {
+      "reason": "other",
+      "theme": "Other",
+      "branch": "-",
+      "mentions": 70,
+      "weighted_share": 0.026,
+      "after_fine_job": 10,
+      "share_after_fine_job": 0.071,
+      "controllable": 0.0,
+      "note": "",
+      "score": 0.0,
+      "top_categories": [
+        "Several or unclear",
+        "Cleaning",
+        "AC and appliance repair"
+      ],
+      "turn_to": [
+        "Put it off",
+        "Another app or brand",
+        "Local or known person"
+      ],
+      "quotes": [
+        {
+          "id": "35349b12f83b",
+          "quote": "Services are also fine only If you keep using it they will make it more expensive for you.",
+          "source": "play_store",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap",
+          "fine_job": true,
+          "behaviour": "Not stated"
+        },
+        {
+          "id": "b1771ab7f86b",
+          "quote": "The Urban Company app has deteriorated significantly. It takes a lot of time to load",
+          "source": "play_store",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap",
+          "fine_job": true,
+          "behaviour": "Put it off"
+        },
+        {
+          "id": "50279c31115a",
+          "quote": "the charges have increased a lot and even if you are ready to pay the atrocious amount, the help is always unavailable",
+          "source": "play_store",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap",
+          "fine_job": true,
+          "behaviour": "Put it off"
+        },
+        {
+          "id": "04cb94a3a4c3",
+          "quote": "only chatbot is there, it has only two options, cancel or reschedule. no matter what you say, it does not connect you with an executive",
+          "source": "play_store",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap",
+          "fine_job": true,
+          "behaviour": "Put it off"
+        },
+        {
+          "id": "365d7ff045ca",
+          "quote": "disappoints me that it is not available in vijayawada",
+          "source": "play_store",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap",
+          "fine_job": true,
+          "behaviour": "Put it off"
+        }
+      ]
+    },
+    {
+      "reason": "no_trigger_or_forgot",
+      "theme": "Nothing prompted them",
+      "branch": "notice",
+      "mentions": 1,
+      "weighted_share": 0.0,
+      "after_fine_job": 0,
+      "share_after_fine_job": 0.0,
+      "controllable": 1.0,
+      "note": "",
+      "score": 0.0,
+      "top_categories": [
+        "Cleaning"
+      ],
+      "turn_to": [
+        "Put it off"
+      ],
+      "quotes": [
+        {
+          "id": "b52ab0e35395",
+          "quote": "always it shows slots not available.",
+          "source": "play_store",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap",
+          "fine_job": false,
+          "behaviour": "Put it off"
+        }
+      ]
+    }
+  ],
+  "segments": {
+    "Category": [
+      {
+        "value": "Several or unclear",
+        "n": 642,
+        "leak_rate": 0.743,
+        "returned_rate": 0.093,
+        "top_themes": [
+          "No slot or hard to book",
+          "Bad or poor first job",
+          "Refund or support trouble"
+        ],
+        "turn_to": [
+          "Put it off",
+          "Another app or brand"
+        ]
+      },
+      {
+        "value": "Cleaning",
+        "n": 327,
+        "leak_rate": 0.74,
+        "returned_rate": 0.092,
+        "top_themes": [
+          "Bad or poor first job",
+          "No slot or hard to book",
+          "Refund or support trouble"
+        ],
+        "turn_to": [
+          "Put it off",
+          "Another app or brand"
+        ]
+      },
+      {
+        "value": "AC and appliance repair",
+        "n": 190,
+        "leak_rate": 0.874,
+        "returned_rate": 0.053,
+        "top_themes": [
+          "Bad or poor first job",
+          "No slot or hard to book",
+          "Feels expensive"
+        ],
+        "turn_to": [
+          "Put it off",
+          "Another app or brand"
+        ]
+      },
+      {
+        "value": "Plumbing, electrical, carpentry",
+        "n": 91,
+        "leak_rate": 0.813,
+        "returned_rate": 0.077,
+        "top_themes": [
+          "Bad or poor first job",
+          "Feels expensive",
+          "No slot or hard to book"
+        ],
+        "turn_to": [
+          "Put it off",
+          "Another app or brand"
+        ]
+      },
+      {
+        "value": "Water purifier and products",
+        "n": 83,
+        "leak_rate": 0.904,
+        "returned_rate": 0.036,
+        "top_themes": [
+          "Bad or poor first job",
+          "Refund or support trouble",
+          "No slot or hard to book"
+        ],
+        "turn_to": [
+          "Put it off",
+          "Another app or brand"
+        ]
+      },
+      {
+        "value": "Salon for women",
+        "n": 79,
+        "leak_rate": 0.911,
+        "returned_rate": 0.051,
+        "top_themes": [
+          "Bad or poor first job",
+          "No slot or hard to book",
+          "Refund or support trouble"
+        ],
+        "turn_to": [
+          "Put it off",
+          "Another app or brand"
+        ]
+      },
+      {
+        "value": "Salon for men, spa, massage",
+        "n": 36,
+        "leak_rate": 0.75,
+        "returned_rate": 0.028,
+        "top_themes": [
+          "No slot or hard to book",
+          "Bad or poor first job",
+          "Feels expensive"
+        ],
+        "turn_to": [
+          "Put it off",
+          "Another app or brand"
+        ]
+      },
+      {
+        "value": "Painting, waterproofing",
+        "n": 15,
+        "leak_rate": 1.0,
+        "returned_rate": 0.0,
+        "top_themes": [
+          "Bad or poor first job",
+          "Refund or support trouble",
+          "No slot or hard to book"
+        ],
+        "turn_to": [
+          "Put it off",
+          "Another app or brand"
+        ]
+      },
+      {
+        "value": "Pest control",
+        "n": 13,
+        "leak_rate": 0.923,
+        "returned_rate": 0.0,
+        "top_themes": [
+          "Bad or poor first job",
+          "No slot or hard to book",
+          "Refund or support trouble"
+        ],
+        "turn_to": [
+          "Put it off",
+          "Another app or brand"
+        ]
+      }
+    ],
+    "What set off the need": [
+      {
+        "value": "Not stated",
+        "n": 1082,
+        "leak_rate": 0.768,
+        "returned_rate": 0.067,
+        "top_themes": [
+          "Bad or poor first job",
+          "No slot or hard to book",
+          "Refund or support trouble"
+        ],
+        "turn_to": [
+          "Put it off",
+          "Another app or brand"
+        ]
+      },
+      {
+        "value": "Something broke",
+        "n": 188,
+        "leak_rate": 0.915,
+        "returned_rate": 0.053,
+        "top_themes": [
+          "Bad or poor first job",
+          "Refund or support trouble",
+          "Feels expensive"
+        ],
+        "turn_to": [
+          "Put it off",
+          "Another app or brand"
+        ]
+      },
+      {
+        "value": "Routine or self-care",
+        "n": 174,
+        "leak_rate": 0.741,
+        "returned_rate": 0.172,
+        "top_themes": [
+          "No slot or hard to book",
+          "Bad or poor first job",
+          "Refund or support trouble"
+        ],
+        "turn_to": [
+          "Put it off",
+          "Another app or brand"
+        ]
+      },
+      {
+        "value": "Life event (guests, festival, move)",
+        "n": 24,
+        "leak_rate": 0.833,
+        "returned_rate": 0.083,
+        "top_themes": [
+          "Bad or poor first job",
+          "No slot or hard to book",
+          "Feels expensive"
+        ],
+        "turn_to": [
+          "Put it off"
+        ]
+      },
+      {
+        "value": "Seasonal",
+        "n": 8,
+        "leak_rate": 1.0,
+        "returned_rate": 0.0,
+        "top_themes": [
+          "Bad or poor first job",
+          "No slot or hard to book"
+        ],
+        "turn_to": [
+          "Did it themselves",
+          "Local or known person"
+        ]
+      }
+    ],
+    "Household": [
+      {
+        "value": "Not stated",
+        "n": 1448,
+        "leak_rate": 0.784,
+        "returned_rate": 0.079,
+        "top_themes": [
+          "Bad or poor first job",
+          "No slot or hard to book",
+          "Refund or support trouble"
+        ],
+        "turn_to": [
+          "Put it off",
+          "Another app or brand"
+        ]
+      },
+      {
+        "value": "Family with kids",
+        "n": 11,
+        "leak_rate": 0.909,
+        "returned_rate": 0.0,
+        "top_themes": [
+          "Bad or poor first job",
+          "No slot or hard to book",
+          "Someone else decides"
+        ],
+        "turn_to": [
+          "Put it off",
+          "Another app or brand"
+        ]
+      },
+      {
+        "value": "Elderly parents",
+        "n": 6,
+        "leak_rate": 0.833,
+        "returned_rate": 0.0,
+        "top_themes": [
+          "Bad or poor first job",
+          "No slot or hard to book"
+        ],
+        "turn_to": [
+          "Another app or brand"
+        ]
+      },
+      {
+        "value": "Couple",
+        "n": 5,
+        "leak_rate": 0.8,
+        "returned_rate": 0.2,
+        "top_themes": [
+          "Refund or support trouble",
+          "Bad or poor first job",
+          "Feels expensive"
+        ],
+        "turn_to": [
+          "Put it off",
+          "Did it themselves"
+        ]
+      },
+      {
+        "value": "Single or flatmates",
+        "n": 5,
+        "leak_rate": 1.0,
+        "returned_rate": 0.0,
+        "top_themes": [
+          "No slot or hard to book",
+          "Bad or poor first job",
+          "Other"
+        ],
+        "turn_to": [
+          "Put it off"
+        ]
+      }
+    ],
+    "City (where stated)": []
+  },
+  "why_return": {
+    "n": 115,
+    "reasons": [
+      {
+        "theme": "Habit and reliability",
+        "mentions": 60
+      },
+      {
+        "theme": "Convenient and predictable",
+        "mentions": 48
+      },
+      {
+        "theme": "Bad or poor first job",
+        "mentions": 30
+      },
+      {
+        "theme": "No slot or hard to book",
+        "mentions": 22
+      },
+      {
+        "theme": "Feels expensive",
+        "mentions": 21
+      },
+      {
+        "theme": "Refund or support trouble",
+        "mentions": 17
+      }
+    ],
+    "quotes": [
+      {
+        "id": "15fa51e1019a",
+        "quote": "There's always someone available even when I book just a day before. Perfect when I need last minute service!",
+        "source": "play_store",
+        "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap",
+        "fine_job": false,
+        "behaviour": "Regular UC user"
+      },
+      {
+        "id": "9b425e652905",
+        "quote": "A bit costly, yet the personnel they send are very professional compared to other similar apps.",
+        "source": "play_store",
+        "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap",
+        "fine_job": false,
+        "behaviour": "Regular UC user"
+      },
+      {
+        "id": "dbec5c58f58a",
+        "quote": "can I regular booking manage. in month pay.",
+        "source": "play_store",
+        "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap",
+        "fine_job": false,
+        "behaviour": "Regular UC user"
+      },
+      {
+        "id": "c24d777b9dcf",
+        "quote": "The helpers are very nice and polite n well behaved.",
+        "source": "play_store",
+        "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap",
+        "fine_job": false,
+        "behaviour": "Regular UC user"
+      }
+    ]
+  },
+  "unmet_themes": [],
+  "sources": [
+    {
+      "source": "Google Play reviews",
+      "pulled": 0,
+      "prefiltered": 0,
+      "tagged": 1410,
+      "kept": 1113,
+      "period": ""
+    },
+    {
+      "source": "App Store reviews",
+      "pulled": 0,
+      "prefiltered": 0,
+      "tagged": 254,
+      "kept": 237,
+      "period": ""
+    },
+    {
+      "source": "YouTube comments",
+      "pulled": 0,
+      "prefiltered": 0,
+      "tagged": 210,
+      "kept": 126,
+      "period": ""
+    }
+  ],
+  "models": {
+    "not recorded (earlier runs)": 824,
+    "groq/openai/gpt-oss-120b": 390,
+    "gemini/gemini-3.6-flash": 300,
+    "gemini/gemini-3.8-flash": 225,
+    "groq/openai/gpt-oss-20b": 135
+  },
+  "definitions": {
+    "kept": {
+      "n": 1476,
+      "text": "Items that passed the gate: on topic, not a duplicate, quote found verbatim, not low confidence."
+    },
+    "weighted_share": {
+      "n": 1160,
+      "text": "Share of reason mentions among the 1160 leak items (left or at risk). The first reason counts 1, later ones 0.5; store reviews are re-weighted to the public star mix."
+    },
+    "share_after_fine_job": {
+      "n": 70,
+      "text": "Same, among the 70 leak items where nothing went wrong with the job."
+    },
+    "silent_leavers": {
+      "n": 46,
+      "text": "Items that say they went elsewhere or put it off, after a job with no complaint (46 items). Percentages 'of silent leavers' use this denominator."
+    },
+    "nothing_went_wrong_share": {
+      "n": 1476,
+      "share": 0.177,
+      "text": "Share of kept items with no complaint about the job itself."
+    },
+    "cannot_see": "People who quietly never come back leave no review. The engine only sees silent leavers who wrote something; the survey cohort (23 people with a full 90-day window) is the proxy for the rest."
+  }
+}

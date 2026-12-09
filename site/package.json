@@ -1,0 +1,6 @@
+{
+  "name": "repeat-lab",
+  "private": true,
+  "type": "module",
+  "description": "90-Day Repeat Lab: discovery engine and AI evidence log (static site + two API functions)"
+}

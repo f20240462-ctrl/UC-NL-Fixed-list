@@ -1,0 +1,504 @@
+{
+ "about": "40 hand-written home problems with the labels we expect. Written by us before running the AI; review and correct the labels yourself before reporting the score. Tile cracks and seepage count as the landlord's job only in a rented home.",
+ "cases": [
+  {
+   "id": "E01",
+   "note": "Bathroom tap drips all night",
+   "rented": true,
+   "expected": [
+    {
+     "trade": "plumber",
+     "payer": "you",
+     "urgency": "can_wait"
+    }
+   ]
+  },
+  {
+   "id": "E02",
+   "note": "Flush keeps running after every use",
+   "rented": true,
+   "expected": [
+    {
+     "trade": "plumber",
+     "payer": "you",
+     "urgency": "soon"
+    }
+   ]
+  },
+  {
+   "id": "E03",
+   "note": "Kitchen sink drains really slowly",
+   "rented": true,
+   "expected": [
+    {
+     "trade": "plumber",
+     "payer": "you",
+     "urgency": "can_wait"
+    }
+   ]
+  },
+  {
+   "id": "E04",
+   "note": "Water is leaking from under the kitchen sink right now, floor is wet",
+   "rented": true,
+   "expected": [
+    {
+     "trade": "plumber",
+     "payer": "you",
+     "urgency": "urgent"
+    }
+   ]
+  },
+  {
+   "id": "E05",
+   "note": "No water coming in any tap since morning, building pump might be off",
+   "rented": true,
+   "expected": [
+    {
+     "trade": "plumber",
+     "payer": "landlord",
+     "urgency": "urgent"
+    }
+   ]
+  },
+  {
+   "id": "E06",
+   "note": "Shower head has low pressure",
+   "rented": true,
+   "expected": [
+    {
+     "trade": "plumber",
+     "payer": "you",
+     "urgency": "can_wait"
+    }
+   ]
+  },
+  {
+   "id": "E07",
+   "note": "Geyser not heating water",
+   "rented": true,
+   "expected": [
+    {
+     "trade": "plumber",
+     "payer": "you",
+     "urgency": "soon"
+    }
+   ]
+  },
+  {
+   "id": "E08",
+   "note": "Bedroom switch sparks when I turn it on",
+   "rented": true,
+   "expected": [
+    {
+     "trade": "electrician",
+     "payer": "you",
+     "urgency": "urgent"
+    }
+   ]
+  },
+  {
+   "id": "E09",
+   "note": "Burning smell from the hall socket",
+   "rented": true,
+   "expected": [
+    {
+     "trade": "electrician",
+     "payer": "you",
+     "urgency": "urgent"
+    }
+   ]
+  },
+  {
+   "id": "E10",
+   "note": "Ceiling fan wobbles at high speed",
+   "rented": true,
+   "expected": [
+    {
+     "trade": "electrician",
+     "payer": "you",
+     "urgency": "can_wait"
+    }
+   ]
+  },
+  {
+   "id": "E11",
+   "note": "Tube light in the kitchen flickers",
+   "rented": true,
+   "expected": [
+    {
+     "trade": "electrician",
+     "payer": "you",
+     "urgency": "can_wait"
+    }
+   ]
+  },
+  {
+   "id": "E12",
+   "note": "One socket in the bedroom doesn't work",
+   "rented": true,
+   "expected": [
+    {
+     "trade": "electrician",
+     "payer": "you",
+     "urgency": "can_wait"
+    }
+   ]
+  },
+  {
+   "id": "E13",
+   "note": "Bulb in the bathroom fused",
+   "rented": true,
+   "expected": [
+    {
+     "trade": "electrician",
+     "payer": "diy",
+     "urgency": "can_wait"
+    }
+   ]
+  },
+  {
+   "id": "E14",
+   "note": "Mild shock when I touch the washing machine",
+   "rented": true,
+   "expected": [
+    {
+     "trade": "electrician",
+     "payer": "you",
+     "urgency": "urgent"
+    }
+   ]
+  },
+  {
+   "id": "E15",
+   "note": "Balcony door sticks and is hard to close",
+   "rented": true,
+   "expected": [
+    {
+     "trade": "carpenter",
+     "payer": "you",
+     "urgency": "can_wait"
+    }
+   ]
+  },
+  {
+   "id": "E16",
+   "note": "Wardrobe hinge came off, door hanging",
+   "rented": true,
+   "expected": [
+    {
+     "trade": "carpenter",
+     "payer": "you",
+     "urgency": "soon"
+    }
+   ]
+  },
+  {
+   "id": "E17",
+   "note": "Main door lock is jammed, can't lock the flat",
+   "rented": true,
+   "expected": [
+    {
+     "trade": "carpenter",
+     "payer": "you",
+     "urgency": "urgent"
+    }
+   ]
+  },
+  {
+   "id": "E18",
+   "note": "Drawer handle is loose",
+   "rented": true,
+   "expected": [
+    {
+     "trade": "carpenter",
+     "payer": "you",
+     "urgency": "can_wait"
+    }
+   ]
+  },
+  {
+   "id": "E19",
+   "note": "Bedroom door frame is cracked",
+   "rented": true,
+   "expected": [
+    {
+     "trade": "carpenter",
+     "payer": "landlord",
+     "urgency": "can_wait"
+    }
+   ]
+  },
+  {
+   "id": "E20",
+   "note": "Damp patch on the bedroom wall near the window",
+   "rented": true,
+   "expected": [
+    {
+     "trade": "painting",
+     "payer": "landlord",
+     "urgency": "can_wait"
+    }
+   ]
+  },
+  {
+   "id": "E21",
+   "note": "Seepage on the bathroom ceiling, paint peeling",
+   "rented": true,
+   "expected": [
+    {
+     "trade": "painting",
+     "payer": "landlord",
+     "urgency": "soon"
+    }
+   ]
+  },
+  {
+   "id": "E22",
+   "note": "Paint chipping near the switchboard in my own flat",
+   "rented": false,
+   "expected": [
+    {
+     "trade": "painting",
+     "payer": "you",
+     "urgency": "can_wait"
+    }
+   ]
+  },
+  {
+   "id": "E23",
+   "note": "Cockroaches in the kitchen at night",
+   "rented": true,
+   "expected": [
+    {
+     "trade": "pest_control",
+     "payer": "you",
+     "urgency": "soon"
+    }
+   ]
+  },
+  {
+   "id": "E24",
+   "note": "Saw termites in the wooden cupboard",
+   "rented": true,
+   "expected": [
+    {
+     "trade": "pest_control",
+     "payer": "you",
+     "urgency": "soon"
+    }
+   ]
+  },
+  {
+   "id": "E25",
+   "note": "Bed bugs since last week",
+   "rented": true,
+   "expected": [
+    {
+     "trade": "pest_control",
+     "payer": "you",
+     "urgency": "soon"
+    }
+   ]
+  },
+  {
+   "id": "E26",
+   "note": "AC not cooling properly",
+   "rented": true,
+   "expected": [
+    {
+     "trade": "ac_service",
+     "payer": "you",
+     "urgency": "soon"
+    }
+   ]
+  },
+  {
+   "id": "E27",
+   "note": "AC is dripping water inside the room",
+   "rented": true,
+   "expected": [
+    {
+     "trade": "ac_service",
+     "payer": "you",
+     "urgency": "soon"
+    }
+   ]
+  },
+  {
+   "id": "E28",
+   "note": "Washing machine makes a loud noise during spin",
+   "rented": true,
+   "expected": [
+    {
+     "trade": "appliance_repair",
+     "payer": "you",
+     "urgency": "can_wait"
+    }
+   ]
+  },
+  {
+   "id": "E29",
+   "note": "RO water tastes odd",
+   "rented": true,
+   "expected": [
+    {
+     "trade": "appliance_repair",
+     "payer": "you",
+     "urgency": "soon"
+    }
+   ]
+  },
+  {
+   "id": "E30",
+   "note": "Fridge not cooling at all, food going bad",
+   "rented": true,
+   "expected": [
+    {
+     "trade": "appliance_repair",
+     "payer": "you",
+     "urgency": "urgent"
+    }
+   ]
+  },
+  {
+   "id": "E31",
+   "note": "Kitchen chimney is greasy and sucks poorly",
+   "rented": true,
+   "expected": [
+    {
+     "trade": "cleaning",
+     "payer": "you",
+     "urgency": "can_wait"
+    }
+   ]
+  },
+  {
+   "id": "E32",
+   "note": "Bathroom tiles have black stains in the grout",
+   "rented": true,
+   "expected": [
+    {
+     "trade": "cleaning",
+     "payer": "you",
+     "urgency": "can_wait"
+    }
+   ]
+  },
+  {
+   "id": "E33",
+   "note": "Sofa has a big tea stain",
+   "rented": true,
+   "expected": [
+    {
+     "trade": "cleaning",
+     "payer": "you",
+     "urgency": "can_wait"
+    }
+   ]
+  },
+  {
+   "id": "E34",
+   "note": "Gas smell near the stove",
+   "rented": true,
+   "expected": [
+    {
+     "trade": "other",
+     "payer": "you",
+     "urgency": "urgent"
+    }
+   ]
+  },
+  {
+   "id": "E35",
+   "note": "Tap drips, the switch in the hall is loose and the balcony door sticks",
+   "rented": true,
+   "expected": [
+    {
+     "trade": "plumber",
+     "payer": "you",
+     "urgency": "can_wait"
+    },
+    {
+     "trade": "electrician",
+     "payer": "you",
+     "urgency": "can_wait"
+    },
+    {
+     "trade": "carpenter",
+     "payer": "you",
+     "urgency": "can_wait"
+    }
+   ]
+  },
+  {
+   "id": "E36",
+   "note": "bathroom mein tap leak ho raha hai aur flush bhi kharab hai",
+   "rented": true,
+   "expected": [
+    {
+     "trade": "plumber",
+     "payer": "you",
+     "urgency": "soon"
+    },
+    {
+     "trade": "plumber",
+     "payer": "you",
+     "urgency": "soon"
+    }
+   ]
+  },
+  {
+   "id": "E37",
+   "note": "fan bahut awaaz karta hai",
+   "rented": true,
+   "expected": [
+    {
+     "trade": "electrician",
+     "payer": "you",
+     "urgency": "can_wait"
+    }
+   ]
+  },
+  {
+   "id": "E38",
+   "note": "Kitchen tap loose, sink drains slowly, and there's a crack in the bathroom tile",
+   "rented": true,
+   "expected": [
+    {
+     "trade": "plumber",
+     "payer": "you",
+     "urgency": "can_wait"
+    },
+    {
+     "trade": "plumber",
+     "payer": "you",
+     "urgency": "can_wait"
+    },
+    {
+     "trade": "painting",
+     "payer": "landlord",
+     "urgency": "can_wait"
+    }
+   ]
+  },
+  {
+   "id": "E39",
+   "note": "All good at home, nothing to fix",
+   "rented": true,
+   "expected": []
+  },
+  {
+   "id": "E40",
+   "note": "Can you also check if my AC needs service?",
+   "rented": true,
+   "expected": [
+    {
+     "trade": "ac_service",
+     "payer": "you",
+     "urgency": "can_wait"
+    }
+   ]
+  }
+ ]
+}

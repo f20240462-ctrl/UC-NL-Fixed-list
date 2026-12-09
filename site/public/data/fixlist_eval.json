@@ -1,0 +1,197 @@
+{
+ "run_at": "2026-12-09T21:45:10.068Z",
+ "cases": 40,
+ "decisions": [
+  {
+   "name": "2 small plumber jobs: hold and stay quiet",
+   "pass": true
+  },
+  {
+   "name": "3 small plumber jobs: worth a visit, nudge",
+   "pass": true
+  },
+  {
+   "name": "1 large job alone is worth a visit",
+   "pass": true
+  },
+  {
+   "name": "urgent job is never held, even with 1 item",
+   "pass": true
+  },
+  {
+   "name": "landlord job is never offered as a UC visit",
+   "pass": true
+  },
+  {
+   "name": "do-it-yourself job is not bundled",
+   "pass": true
+  },
+  {
+   "name": "different trades are not bundled together",
+   "pass": true
+  },
+  {
+   "name": "removed jobs don't count toward a visit",
+   "pass": true
+  },
+  {
+   "name": "owned home: AI 'landlord' label is turned back into 'you'",
+   "pass": true
+  },
+  {
+   "name": "values outside the schema fall back safely",
+   "pass": true
+  }
+ ],
+ "methods": [
+  {
+   "method": "rules",
+   "cases": 40,
+   "errors": 0,
+   "job_count_right": {
+    "k": 32,
+    "n": 40,
+    "share": 0.8
+   },
+   "trade": {
+    "k": 37,
+    "n": 44,
+    "share": 0.841
+   },
+   "who_fixes": {
+    "k": 40,
+    "n": 44,
+    "share": 0.909
+   },
+   "urgency": {
+    "k": 30,
+    "n": 44,
+    "share": 0.682
+   },
+   "urgent_recall": {
+    "k": 5,
+    "n": 8,
+    "share": 0.625
+   },
+   "false_urgent": 0,
+   "invented_jobs": 8,
+   "misses": [
+    {
+     "id": "E04",
+     "note": "Water is leaking from under the kitchen sink right now, floor is wet",
+     "problem": "urgency: expected urgent, got can_wait"
+    },
+    {
+     "id": "E05",
+     "note": "No water coming in any tap since morning, building pump might be off",
+     "problem": "payer: expected landlord, got you"
+    },
+    {
+     "id": "E07",
+     "note": "Geyser not heating water",
+     "problem": "urgency: expected soon, got can_wait"
+    },
+    {
+     "id": "E10",
+     "note": "Ceiling fan wobbles at high speed",
+     "problem": "payer: expected you, got landlord"
+    },
+    {
+     "id": "E16",
+     "note": "Wardrobe hinge came off, door hanging",
+     "problem": "urgency: expected soon, got can_wait"
+    },
+    {
+     "id": "E17",
+     "note": "Main door lock is jammed, can't lock the flat",
+     "problem": "urgency: expected urgent, got can_wait"
+    },
+    {
+     "id": "E19",
+     "note": "Bedroom door frame is cracked",
+     "problem": "trade: expected carpenter, got painting"
+    },
+    {
+     "id": "E21",
+     "note": "Seepage on the bathroom ceiling, paint peeling",
+     "problem": "urgency: expected soon, got can_wait"
+    },
+    {
+     "id": "E22",
+     "note": "Paint chipping near the switchboard in my own flat",
+     "problem": "trade: expected painting, got electrician"
+    },
+    {
+     "id": "E23",
+     "note": "Cockroaches in the kitchen at night",
+     "problem": "urgency: expected soon, got can_wait"
+    },
+    {
+     "id": "E24",
+     "note": "Saw termites in the wooden cupboard",
+     "problem": "urgency: expected soon, got can_wait"
+    },
+    {
+     "id": "E25",
+     "note": "Bed bugs since last week",
+     "problem": "urgency: expected soon, got can_wait"
+    },
+    {
+     "id": "E26",
+     "note": "AC not cooling properly",
+     "problem": "urgency: expected soon, got can_wait"
+    },
+    {
+     "id": "E27",
+     "note": "AC is dripping water inside the room",
+     "problem": "trade: expected ac_service, got plumber"
+    },
+    {
+     "id": "E27",
+     "note": "AC is dripping water inside the room",
+     "problem": "urgency: expected soon, got can_wait"
+    },
+    {
+     "id": "E29",
+     "note": "RO water tastes odd",
+     "problem": "urgency: expected soon, got can_wait"
+    },
+    {
+     "id": "E30",
+     "note": "Fridge not cooling at all, food going bad",
+     "problem": "trade: expected appliance_repair, got ac_service"
+    },
+    {
+     "id": "E30",
+     "note": "Fridge not cooling at all, food going bad",
+     "problem": "urgency: expected urgent, got can_wait"
+    },
+    {
+     "id": "E31",
+     "note": "Kitchen chimney is greasy and sucks poorly",
+     "problem": "trade: expected cleaning, got appliance_repair"
+    },
+    {
+     "id": "E32",
+     "note": "Bathroom tiles have black stains in the grout",
+     "problem": "payer: expected you, got landlord"
+    },
+    {
+     "id": "E34",
+     "note": "Gas smell near the stove",
+     "problem": "trade: expected other, got cleaning"
+    },
+    {
+     "id": "E36",
+     "note": "bathroom mein tap leak ho raha hai aur flush bhi kharab hai",
+     "problem": "urgency: expected soon, got can_wait"
+    },
+    {
+     "id": "E36",
+     "note": "bathroom mein tap leak ho raha hai aur flush bhi kharab hai",
+     "problem": "missed a plumber job"
+    }
+   ]
+  }
+ ]
+}

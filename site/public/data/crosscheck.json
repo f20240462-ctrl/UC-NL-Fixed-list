@@ -1,10 +1,50 @@
 [
-  {"reason": "quality_or_bad_experience", "survey": "Non-returners rated their first job 4.3 of 5 (returners 4.0); 13 of 16 in Form 2 gave 4 or 5.", "verdict": "Challenged", "so_what": "Bad jobs drive public complaints, but they are not why satisfied people fail to come back within 90 days."},
-  {"reason": "price_perception", "survey": "Price did not come up among the reasons people gave for going elsewhere.", "verdict": "Challenged", "so_what": "Out of scope anyway (no pricing changes); not pursued."},
-  {"reason": "small_job_not_worth_app", "survey": "'Too small a job' and 'easier to call or WhatsApp' were given for going elsewhere; 5 of 12 non-returners used a local or known contact.", "verdict": "Survey finds more", "so_what": "Reviews are written at the first job, so they rarely see the next small job. The survey does."},
-  {"reason": "trust_in_person_not_platform", "survey": "'Already had someone I trust' was the top reason in Form 2; 3 of 3 asked thought of UC but did not seriously consider it.", "verdict": "Survey finds more", "so_what": "The next need is lost at the choice step, to a person, not to another app."},
-  {"reason": "no_trigger_or_forgot", "survey": "Only 2 of 16 track due dates with reminders; 11 of 16 want help knowing when something is due.", "verdict": "Survey finds more", "so_what": "Needs surface late and urgent, which favours the person already on speed dial."},
-  {"reason": "didnt_know_uc_offers_it", "survey": "People knew about 6 of 10 UC categories on average.", "verdict": "Confirmed", "so_what": "Awareness of categories is not the gap; a 'did you know UC does X' push would miss."},
-  {"reason": "booking_friction_slots", "survey": "Not asked in either form.", "verdict": "Engine only", "so_what": "New lead from the engine; added to the voice-note interviews."},
-  {"reason": "household_decision_dynamics", "survey": "2 of 6 in Form 2 said someone else in the house decided; parents arranged services for 3 of 4 aged 18-25.", "verdict": "Confirmed", "so_what": "Matters for family homes, less for people living on their own (the target segment)."}
+ {
+  "reason": "quality_or_bad_experience",
+  "survey": "Non-returners rated their first job 4.3 of 5 (returners 4.0); 13 of 16 in Form 2 gave 4 or 5.",
+  "verdict": "Challenged",
+  "so_what": "Bad jobs drive public complaints, but they are not why satisfied people fail to come back within 90 days."
+ },
+ {
+  "reason": "price_perception",
+  "survey": "Price did not come up among the reasons people gave for going elsewhere.",
+  "verdict": "Challenged",
+  "so_what": "Out of scope anyway (no pricing changes); not pursued."
+ },
+ {
+  "reason": "small_job_not_worth_app",
+  "survey": "'Too small a job' and 'easier to call or WhatsApp' were given for going elsewhere; 5 of 12 non-returners used a local or known contact.",
+  "verdict": "Survey finds more",
+  "so_what": "Reviews are written at the first job, so they rarely see the next small job. The survey does."
+ },
+ {
+  "reason": "trust_in_person_not_platform",
+  "survey": "'Already had someone I trust' was the top reason in Form 2; 3 of 3 asked thought of UC but did not seriously consider it.",
+  "verdict": "Survey finds more",
+  "so_what": "The next need is lost at the choice step, to a person, not to another app."
+ },
+ {
+  "reason": "no_trigger_or_forgot",
+  "survey": "Only 2 of 16 track due dates with reminders; 11 of 16 want help knowing when something is due.",
+  "verdict": "Survey finds more",
+  "so_what": "Needs surface late and urgent, which favours the person already on speed dial."
+ },
+ {
+  "reason": "didnt_know_uc_offers_it",
+  "survey": "People knew about 6 of 10 UC categories on average.",
+  "verdict": "Confirmed",
+  "so_what": "Awareness of categories is not the gap; a 'did you know UC does X' push would miss."
+ },
+ {
+  "reason": "booking_friction_slots",
+  "survey": "Not asked in either form.",
+  "verdict": "Engine only",
+  "so_what": "New lead from the engine that the surveys did not ask about; kept as an open question, not built on."
+ },
+ {
+  "reason": "household_decision_dynamics",
+  "survey": "2 of 6 in Form 2 said someone else in the house decided; parents arranged services for 3 of 4 aged 18-25.",
+  "verdict": "Confirmed",
+  "so_what": "Matters for family homes, less for people living on their own (the target segment)."
+ }
 ]

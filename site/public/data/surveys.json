@@ -1,8 +1,22 @@
 {
-  "surveys": [
-    {"survey": "Form 1: UC repeat booking", "responses": 38, "uc_users": 21, "notes": "Booked UC in the last 6 months. Asked age, city, household, who arranges services, notifications, think-of-UC-first (1-5)."},
-    {"survey": "Form 2: Getting things done at home", "responses": 23, "uc_users": 16, "notes": "Anyone who has ever booked UC. Asked how each service is timed, what they expected after the job, what they did with the next need, how they track due dates."},
-    {"survey": "Pooled", "responses": 61, "uc_users": 37, "notes": "23 can be measured against the 90-day window; 9 of them rebooked. Wording and screeners differ between the forms, so pooled figures are directional. Contact details were removed before analysis."}
-  ],
-  "interviews": {"method": "Async WhatsApp voice notes: story of the last home job, a 'what would you do right now' task, reactions to 3 concepts and a ranking", "target": 5, "done": 0}
+ "surveys": [
+  {
+   "survey": "Form 1: UC repeat booking",
+   "responses": 38,
+   "uc_users": 21,
+   "notes": "Booked UC in the last 6 months. Asked age, city, household, who arranges services, notifications, think-of-UC-first (1-5)."
+  },
+  {
+   "survey": "Form 2: Getting things done at home",
+   "responses": 23,
+   "uc_users": 16,
+   "notes": "Anyone who has ever booked UC. Asked how each service is timed, what they expected after the job, what they did with the next need, how they track due dates."
+  },
+  {
+   "survey": "Pooled",
+   "responses": 61,
+   "uc_users": 37,
+   "notes": "23 can be measured against the 90-day window; 9 of them rebooked. Wording and screeners differ between the forms, so pooled figures are directional. Contact details were removed before analysis."
+  }
+ ]
 }

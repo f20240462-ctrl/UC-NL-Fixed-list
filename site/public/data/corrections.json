@@ -11,7 +11,7 @@
   "title": "Ranking said quality and price are the problem",
   "ai_output": "Bad first jobs (18%) and price (12%) were the biggest themes; 'job too small for an app' and 'trusts a person' were under 2%.",
   "why_rejected": "Survey respondents who did not come back were as satisfied as those who did (4.3 vs 4.0 of 5) and did not mention price. Store reviews over-represent unhappy people and are written at the first job, before any next need.",
-  "change": "Store reviews are re-weighted to the public star mix, the score gives half its weight to leaks after a fine job, and price and pro-side issues score zero because the brief rules them out. Reddit 'need' threads were added to see the next-need moment."
+  "change": "Store reviews are re-weighted to the public star mix, the score gives half its weight to leaks after a fine job, and price and pro-side issues score zero because the brief rules them out. Reddit 'need' threads were planned to see the next-need moment, but Reddit blocked the collector (403), so the survey covers that moment instead."
  },
  {
   "where": "Tagger",
